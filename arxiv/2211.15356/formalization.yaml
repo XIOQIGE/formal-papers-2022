@@ -57,5 +57,28 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    Theorem 1 (Eq. (7), main.tex:299-319) of arXiv:2211.15356v1 is false as
+    stated: the claimed Hamming-distance bound epsilon = (1/2) sum epsilon_a
+    to a SAC function fails because epsilon_a = f_hat(a) is signed. At n = 1
+    no SAC Boolean function exists (not_exists_satisfiesSAC_one); for every
+    n >= 1 the parity function has epsilon_a = -2^n, so epsilon < 0, and
+    theorem1_refuted_parity refutes the bound for every Boolean function
+    (theorem1_refuted gives the literal universal disproof). Even under
+    n >= 2 and epsilon >= 0, the half-parity function on 2k variables has
+    epsilon = 0 but lies at Hamming distance at least 2^(2k-2) from every
+    SAC function (theorem1_refuted_nonneg_eps,
+    theorem1_refuted_two_le_nonneg). The notes also record a sign error in
+    Eq. (13) (f_hat(e_i) = 2^n (2*<epsilon_i> - 1), refuted by
+    eq_class_quant_literal_refuted) and an unsquared (b - a) denominator in
+    Proposition 1 / Eq. (15) (hoeffding_literal_refuted,
+    classical_hoeffding_literal_refuted), with sharp repairs
+    (autocorr_eq_qsac_repaired, hoeffding_repaired,
+    classical_sample_complexity_repaired). Only the distance-bound
+    interpretation in Algorithm 1 Step 6 and Algorithm 2 Step 5 depends on
+    Theorem 1; no numbered result in Sections 4-7 does. See README.md,
+    Refuted Key Results and Formalization Notes.
+
 review:
   status: "agent-reviewed"
