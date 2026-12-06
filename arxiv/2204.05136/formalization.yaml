@@ -49,5 +49,19 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    README.md's Refuted Key Results records that Theorem 2 (main.tex:627) is
+    unconditionally false for the Section 2.2 QFE scheme:
+    qfe_not_adaptive_ind_qfe_cpa and qfe_not_selective_ind_qfe_cpa derive
+    the explicit 2-query PPT attack qfeKeyPairingAttack with advantage at
+    least 1/4 (and theorem_2_implies_not_mddh), while
+    concretePairingGroupFamily11_qfe_correct_and_broken witnesses exact
+    advantage 100/121 on the prime-order 11 pairing group. The companion
+    typo at main.tex:402/431 (literal b_i subscript) is refuted by
+    qfeDecryptLiteralTypo_counterexample, while the intended b_j formula is
+    repaired in qfeDecryptGroup_eq and qfeFE_correct (README.md, Refuted
+    Key Results and Formalization Notes items 1-2).
+
 review:
   status: "agent-reviewed"
