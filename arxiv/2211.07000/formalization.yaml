@@ -46,5 +46,20 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    README.md's Refuted Key Results records that
+    lem:flip:sign:prune:state:space (main.tex:474-477) and
+    thm:cluster:maintain:flip:sign (main.tex:491-494) are false: on the
+    12-vertex graph counterexampleGraph at epsilon = 9/20,
+    disproof_lem_flip_sign_prune_state_space and
+    disproof_thm_cluster_maintain_flip_sign_neg_to_pos / _pos_to_neg give
+    explicit counterexamples, with counterexample_standing_hypotheses
+    witnessing the standing hypotheses. A sound two-hop replacement is
+    proved as lem_flip_sign_prune_two_hop, and the dependent thm:result and
+    thm:result:flip:sign:complexity are omitted rather than formalized
+    conditionally (README.md, Refuted Key Results and Formalization Notes
+    item 3).
+
 review:
   status: "agent-reviewed"
