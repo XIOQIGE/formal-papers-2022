@@ -44,6 +44,28 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    Propositions B.6 (paper.tex:921-928) and B.8 (paper.tex:1062-1064) of
+    arXiv:2212.06932v1 are false as stated for general invertible complex
+    matrices A with zero diagonal when n >= 2. At n = 2 and
+    A = [[0, 1], [1, 0]] (offDiag2, det A = -1, zero diagonal), both at
+    s_1 = s_2 = 1 (Proposition B.6) and at s_1 = s_2 = -1 (Proposition B.8),
+    the paper Fourier transform of E(A, x) |x_1|^{s_1} |x_2|^{s_2} is not
+    represented by any function continuous at 0: pairing against a Gaussian
+    approximate identity diverges logarithmically as c -> 0+. The Lean
+    counterexamples are propDefineg_counterexample (Proposition B.6) and
+    prop_smooth_fourier_counterexample (Proposition B.8) in
+    AppendixBCounterexamples.lean, each with complexBilin, fourierInv, and
+    fourier convention variants. Consequently the continuous-at-0
+    representative g(0) used in Section 3.3 (paper.tex:550-558) does not
+    exist in general for non-diagonal zero-diagonal A. Both propositions are
+    repaired and proved for n = 1 and for all invertible diagonal A, and the
+    lambda-twisted Gaudin intertwining theorem is proved unconditionally for
+    n = 3. The notes also record repairable discrepancies in Lemmas 3.2,
+    3.3, A.2, B.3, B.5, and at paper.tex:547. See README.md, Refuted Key
+    Results and Formalization Notes.
+
 review:
   status: "agent-reviewed"
   notes: "Verified by the Lean 4 kernel under standard Lean axioms and allowlisted megatheorems."
